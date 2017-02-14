@@ -1,20 +1,13 @@
 # Personas
 
-## State Agency
-
-### Requester 
-
-### Employee
-
-## Lead Purchasing Organization
-
-### Data administrator
-
-### Vendor relations
-
-### Management
-
-## Vendor
+* State Agency
+** Requester 
+** Employee
+* Lead Purchasing Organization
+** Data administrator
+** Vendor relations
+** Management
+* Vendor
 
 # Design Playbook
 
