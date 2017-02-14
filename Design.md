@@ -1,25 +1,27 @@
-# Understand what people need
+# Design Playbook
 
-# Address the whole experience, from start to finish
+## Understand what people need
 
-# Make it simple and intuitive
+## Address the whole experience, from start to finish
 
-# Build the service using agile and iterative practices
+## Make it simple and intuitive
 
-# Structure budgets and contracts to support delivery
+## Build the service using agile and iterative practices
 
-# Assign one leader and hold that person accountable
+## Structure budgets and contracts to support delivery
 
-# Bring in experienced teams
+## Assign one leader and hold that person accountable
 
-# Choose a modern technology stack
+## Bring in experienced teams
 
-# Deploy in a flexible hosting environment
+## Choose a modern technology stack
 
-# Automate testing and deployments
+## Deploy in a flexible hosting environment
 
-# Manage security and privacy through reusable processes
+## Automate testing and deployments
 
-# Use data to drive decisions
+## Manage security and privacy through reusable processes
 
-# Default to open
+## Use data to drive decisions
+
+## Default to open
