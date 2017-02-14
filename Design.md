@@ -1,1 +1,4 @@
-# 02.14.17 - Journey mapping
+# 02.14.17
+* Kickoff meeting
+* Persona for Prototype A
+* Journey mapping
