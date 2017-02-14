@@ -1,1 +1,1 @@
-Epics will be linked from here to detailed speclets underneath.
+# 02.14.17 - Journey mapping
