@@ -1,22 +1,8 @@
-# Personas
-
-Our primary persona is the State Agency's Requester. This user requests hardware, software, and services on behalf of state agency employees. The requester Wants to cancel, track, and analyze orders. Overall, this user is budget-conscious. More on personas can be found on the official personas artifact.
-
-### State Agency
-* Requester [Primary Persona]
-* Employee
-
-### Lead Purchasing Organization
-* Data administrator
-* Vendor relations
-* Management
-
-### Vendor
-* Enterprise sales rep/point of contact
-
 # Design Playbook
 
 ## Understand what people need
+
+Our primary persona is the State Agency's Requester. This user requests hardware, software, and services on behalf of state agency employees. The requester Wants to cancel, track, and analyze orders. Overall, this user is budget-conscious. More on personas can be found on the official personas artifact.
 
 ## Address the whole experience, from start to finish
 
