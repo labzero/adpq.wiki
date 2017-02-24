@@ -1,7 +1,5 @@
 # Design Playbook
 
-![Home Screen - Test Image](https://github.com/labzero/adpq/blob/develop/docs/Test%20image.png)
-
 ## Understand what people need
 
 Our primary persona is the State Agency's Requester. This user requests hardware, software, and services on behalf of state agency employees. The requester Wants to cancel, track, and analyze orders. Overall, this user is budget-conscious. More on personas can be found on the official personas artifact.
