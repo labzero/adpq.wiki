@@ -1,6 +1,6 @@
 # Design Playbook
 
-![](adpq/docs/wireframes/00.00.00 Sign in .png)
+![](https://github.com/labzero/adpq/blob/develop/docs/wireframes/00.00.00%20Sign%20in.png?raw=true)
 
 ## Understand what people need
 
